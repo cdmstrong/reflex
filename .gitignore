@@ -1,0 +1,22 @@
+*.db
+*.py[cod]
+.web
+assets/external/
+.states
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.env
+docker/
+# Virtual environments
+.venv
+*.zip 
+*.log
+nohup.out
+*.crt
+*.key
+*.pem
